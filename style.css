@@ -1,0 +1,13 @@
+body
+{
+    background: #020617;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+#simCanvas
+{
+    background: #050814;
+    border: 2px solid #38bdf8;
+    
+}
